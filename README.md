@@ -4,7 +4,7 @@ This is my first personal website built with HTML5 for the Power Learn Project s
 
 ## Live Website
 
-https://YOUR-GITHUB-USERNAME.github.io/plp-webdev-week1/
+https://dahir02.github.io/plp-webdev-week1/
 
 ## Assignment Reflection
 
@@ -15,5 +15,5 @@ I also practised creating navigation links, adding an image with descriptive alt
 ## Before publishing
 
 1. Add your own photo to the `images` folder and name it `my-photo.jpg`.
-2. Replace `YOUR-GITHUB-USERNAME` in `index.html` and this README with your GitHub username.
+2. The GitHub profile link and expected GitHub Pages URL are set to `dahir02`.
 3. Validate `index.html` at https://validator.w3.org/ and save a screenshot of the successful result.
