@@ -1,0 +1,1 @@
+Add your own photo to this folder and name it my-photo.jpg. The HTML page expects the image at images/my-photo.jpg.
